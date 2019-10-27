@@ -1,1 +1,2 @@
 * [Security Requirements](https://github.com/srin91297/senate-voting-application/wiki/System-Security-Requirements)
+* [How vote counting works](https://github.com/srin91297/senate-voting-application/wiki/System-Security-Requirements)
