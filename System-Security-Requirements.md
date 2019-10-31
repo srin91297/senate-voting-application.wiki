@@ -9,3 +9,4 @@
  * The database which stores all voter information must encrypt votes before it is stored
  * The system messages it sends and receives will be encrypted using a textbook SSL
  * The system will hand out a security token to authenticate users upon login
+ * The system will log all activity
